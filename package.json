@@ -1,0 +1,41 @@
+{
+  "name": "apex-depth-book",
+  "version": "1.0.0",
+  "description": "Ultra-low-latency Depth of Book (DOM) execution engine and interactive canvas console.",
+  "main": "backend/index.ts",
+  "scripts": {
+    "install:all": "npm install",
+    "dev:backend": "tsx backend/index.ts",
+    "dev:frontend": "vite frontend",
+    "build:frontend": "vite build frontend --outDir ../dist",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "low-latency",
+    "depth-of-book",
+    "execution-engine",
+    "concurrency",
+    "shared-array-buffer",
+    "canvas-rendering"
+  ],
+  "author": "Rishav Raj",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "lucide-react": "^0.436.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "tsx": "^4.19.0",
+    "concurrently": "^8.2.2",
+    "@types/node": "^22.5.4",
+    "@types/ws": "^8.5.12",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "vite": "^5.4.2",
+    "@vitejs/plugin-react": "^4.3.1"
+  }
+}
